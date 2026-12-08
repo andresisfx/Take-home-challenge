@@ -235,12 +235,12 @@ Process for solving real company challenges:
 
 ## 8. Current Progress
 
-**Active stage:** STAGE 1 — MVP: Initial Setup and Server
+**Active stage:** STAGE 2 — API and Endpoints
 
-**Current task:** 1.1 — Prepare the development environment
+**Current task:** 2.1 — Create endpoints with appropriate HTTP methods
 
 ### Completed Tasks
-_(none yet)_
+- [x] STAGE 1 — MVP: Initial Setup and Server (all tasks 1.1–1.8)
 
 ### Technical Decisions Made
 _(none yet)_
