@@ -6,11 +6,13 @@ class ItemCreate(BaseModel):
     name: str
     price: float
 
+
 class ItemResponse(BaseModel):
     id: int
     description: str
     name: str
     price: float
+
 
 class ItemUpdate(BaseModel):
     description: str
