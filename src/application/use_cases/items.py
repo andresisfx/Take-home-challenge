@@ -1,47 +1,35 @@
-fake_db: list[dict] = []
+from src.domain.repositories.item_repository import ItemRepository
 
 
 class GetItemUseCase:
+    def __init__(self, repository:ItemRepository):
+        self.repository = repository
     def execute(self):
-
-        return fake_db
-
+        return self.repository.get_all()
 
 class GetItemByIdUseCase:
+    def __init__(self, repository: ItemRepository):
+        self.repository = repository
     def execute(self, id):
-        founded_item = next((item for item in fake_db if id == item["id"]), None)
-        if founded_item is None:
-            raise ValueError("Item not found")
-        return founded_item
-
+        return self.repository.get_by_id(id)
+        
 
 class CreateItemUseCase:
+    def __init__(self, repository: ItemRepository):
+        self.repository = repository
     def execute(self, data):
-
-        new_id = len(fake_db) + 1
-        new_item = {"id": new_id, **data.model_dump()}
-
-        fake_db.append(new_item)
-        return new_item
-
+        return self.repository.create(data)
 
 class UpdateItemUseCase:
+    def __init__(self, repository: ItemRepository):
+        self.repository = repository
     def execute(self, id, data):
-
-        founded_item = next((item for item in fake_db if id == item["id"]), None)
-        if founded_item is None:
-            raise ValueError("Item not found")
-
-        founded_item.update(data.model_dump())
-        return founded_item
+        return self.repository.update(id,data)
 
 
 class DeleteItemByIdUseCase:
+    def __init__(self, repository: ItemRepository):
+        self.repository = repository
+
     def execute(self, id):
-        founded_item = next((item for item in fake_db if id == item["id"]), None)
-        if founded_item is None:
-            raise ValueError("Item not found")
-
-        fake_db.remove(founded_item)
-
-        return {"message": "Item succesfuly removed"}
+        return self.repository.delete(id)
