@@ -235,12 +235,13 @@ Process for solving real company challenges:
 
 ## 8. Current Progress
 
-**Active stage:** STAGE 2 — API and Endpoints
+**Active stage:** STAGE 3 — Database and ORM
 
-**Current task:** 2.1 — Create endpoints with appropriate HTTP methods
+**Current task:** 3.1 — Configure PostgreSQL
 
 ### Completed Tasks
 - [x] STAGE 1 — MVP: Initial Setup and Server (all tasks 1.1–1.8)
+- [x] STAGE 2 — API and Endpoints (use cases, schemas, DI with Depends)
 
 ### Technical Decisions Made
 _(none yet)_
