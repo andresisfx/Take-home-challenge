@@ -1,12 +1,10 @@
+import os
 from logging.config import fileConfig
 
-import os 
-from dotenv import load_dotenv
-
-from sqlalchemy import engine_from_config
-from sqlalchemy import pool
-
 from alembic import context
+from dotenv import load_dotenv
+from sqlalchemy import engine_from_config, pool
+
 from src.infrastructure.database import Base
 from src.infrastructure.models.item import ItemModel  # noqa: F401
 

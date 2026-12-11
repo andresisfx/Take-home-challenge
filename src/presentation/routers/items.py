@@ -40,7 +40,7 @@ def get_item_by_id(
         raise HTTPException(status_code= 404, detail=str(e) )  
 
 
-@router.post("/",response_model=ItemResponse)
+@router.post("/",response_model=ItemResponse,status_code=201)
 def create_item(
     data: ItemCreate,
     use_case: CreateItemUseCase = Depends(create_item_use_case)

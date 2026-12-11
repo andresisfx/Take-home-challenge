@@ -235,13 +235,14 @@ Process for solving real company challenges:
 
 ## 8. Current Progress
 
-**Active stage:** STAGE 3 — Database and ORM
+**Active stage:** STAGE 4 — Testing
 
-**Current task:** 3.1 — Configure PostgreSQL
+**Current task:** 4.1 — Install and configure Pytest
 
 ### Completed Tasks
 - [x] STAGE 1 — MVP: Initial Setup and Server (all tasks 1.1–1.8)
 - [x] STAGE 2 — API and Endpoints (use cases, schemas, DI with Depends)
+- [x] STAGE 3 — Database and ORM (PostgreSQL, SQLAlchemy, repository pattern, Alembic)
 
 ### Technical Decisions Made
 _(none yet)_
