@@ -1,0 +1,55 @@
+
+version: 2.1
+
+jobs:
+  test:
+    docker:
+      - image: cimg/python:3.11
+      - image: postgres:16
+        environment:
+          POSTGRES_DB: take_home_db
+          POSTGRES_USER: admin
+          POSTGRES_PASSWORD: admin
+
+    environment:
+      DATABASE_URL: postgresql+psycopg2://admin:admin@localhost:5433/take_home_db
+
+    steps:
+      - checkout
+
+      - run:
+          name: Install dependencies
+          command: |
+            python -m pip install --upgrade pip
+            pip install -r requirements.txt
+
+      - run:
+          name: Wait for PostgreSQL
+          command: |
+            python - <<'PY'
+            import socket
+            import time
+
+            for attempt in range(30):
+                try:
+                    with socket.create_connection(("127.0.0.1", 5433), timeout=2):
+                        print("PostgreSQL is ready")
+                        break
+                except OSError:
+                    time.sleep(2)
+            else:
+                raise RuntimeError("PostgreSQL did not become ready")
+            PY
+
+      - run:
+          name: Run database migrations
+          command: alembic upgrade head
+
+      - run:
+          name: Run tests
+          command: pytest tests/
+
+workflows:
+  backend_ci:
+    jobs:
+      - test
