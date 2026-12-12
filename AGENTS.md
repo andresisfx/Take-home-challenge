@@ -217,6 +217,8 @@ Tasks:
 - [ ] Bash scripts for frequent tasks
 - [ ] Dockerfile and Docker Compose
 - [ ] Professional README
+- [ ] Add circle server to test rpoyect
+- [ ] Add the coverage page 
 - [ ] Git setup and commit conventions
 - [ ] Test deployment
 
@@ -235,14 +237,15 @@ Process for solving real company challenges:
 
 ## 8. Current Progress
 
-**Active stage:** STAGE 4 — Testing
+**Active stage:** STAGE 5 — Professionalization and Deployment
 
-**Current task:** 4.1 — Install and configure Pytest
+**Current task:** 5.5 — CI with CircleCI and coverage reporting
 
 ### Completed Tasks
 - [x] STAGE 1 — MVP: Initial Setup and Server (all tasks 1.1–1.8)
 - [x] STAGE 2 — API and Endpoints (use cases, schemas, DI with Depends)
 - [x] STAGE 3 — Database and ORM (PostgreSQL, SQLAlchemy, repository pattern, Alembic)
+- [x] STAGE 4 — Testing (entity tests, use case mocks, endpoint tests)
 
 ### Technical Decisions Made
 _(none yet)_
