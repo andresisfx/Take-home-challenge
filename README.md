@@ -6,6 +6,11 @@ The current implementation includes a complete CRUD API for an `Item` resource a
 
 ---
 
+## Badges
+[![CircleCI](https://dl.circleci.com/status-badge/img/gh/andresisfx/Take-home-challenge/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/andresisfx/Take-home-challenge/tree/main)
+
+---
+
 ## Features
 
 - REST API built with FastAPI
