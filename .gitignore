@@ -9,3 +9,9 @@ __pycache__/
 dist/
 .idea/
 .vscode/
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+coverage.json
